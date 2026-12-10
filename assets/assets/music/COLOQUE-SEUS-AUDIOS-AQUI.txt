@@ -1,0 +1,9 @@
+COLOQUE SEUS ARQUIVOS MP3 NESTA PASTA COM ESTES NOMES EXATOS:
+
+contagem.mp3 = música ambiente durante o contador
+ tique.mp3 = som curto repetido a cada segundo do cronômetro
+nome.mp3 = impacto sonoro reproduzido a cada nome apresentado
+
+Os arquivos de áudio não estão incluídos; coloque seus próprios MP3 aqui.
+A música do contador começa após a primeira interação do visitante (regra de autoplay do navegador)
+e para quando começa a tela preta/apresentação dos nomes.
